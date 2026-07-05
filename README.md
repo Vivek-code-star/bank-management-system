@@ -1,0 +1,1 @@
+I build a python based program -bank management system that helpto store record bank details of account holder and also record witdraw and deposit  an all that this project helps  to the many people as storing  their bank details
