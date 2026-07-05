@@ -1,0 +1,5 @@
+tup =(34,67,89,90,45,32,)
+print(max(tup))
+print(min(tup))
+print(sum(tup))
+print(tup[0],tup[-1])

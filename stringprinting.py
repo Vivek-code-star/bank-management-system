@@ -1,0 +1,1 @@
+print("hi my name is vivek.","i am 20 years old.","i am searching for job.")
